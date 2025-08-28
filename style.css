@@ -1,0 +1,36 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  text-align: center;
+  padding: 50px;
+}
+
+.envelope {
+  width: 200px;
+  height: 120px;
+  background: #fff;
+  margin: auto;
+  border: 2px solid pink;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.letter {
+  font-size: 18px;
+  color: hotpink;
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  margin-top: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
